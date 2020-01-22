@@ -33,10 +33,10 @@ response is including Title and short description. To get ingredients and Instru
 [/api/recipes](- "#api") is calling a [function](- "#result = getRecipes(#api)") to get all Recipes from Database. The api should contain the following recipes:
 
 
-| ID | Name | Short Description | Tags | Ingredient Count | link |
+| RecipeRef | Name | Short Description | Tags | Ingredient Count | link |
 | ---| -----| ----------------- | ---- | ---------------- | -----| 
-| [recipe_OnePotPastamitKürbis](- "?=#result.id")   | [One Pot Pasta mit Kürbis](- "?=#result.name")  | [Sag Hallo zu deinem heutigen Mittagessen: One Pot Pasta mit Kürbis! Feine Penne mit Speck, Kürbis, Salbei und Olivenöl. Mehr Worte sind nicht nötig...](- "=?#result.description") | [Pasta](- "?=#result.tag[0]") [Tag2](- "?=#result.tag[1]") |[5](- "?=#result.count") | [https://www.daskochrezept.de/rezepte/one-pot-pasta-mit-kuerbis](- "?=#result.source")
-| [recipe_OnePotPastamitSpinat](- "?=#result.id")   | [One Pot Pasta mit Spinat](- "?=#result.name")  | [One Pot Pasta + Spinat = ein Essen für Feinschmecker: Wenn du für Spinat, Knoblauch und Nudeln brennst, wirst du dieses Gericht jeden Tag essen wollen!](- "=?#result.description") | [Pasta](- "?=#result.tag[0]") [Tag2](- "?=#result.tag[1]") |[5](- "?=#result.count") | [https://www.daskochrezept.de/rezepte/one-pot-pasta-mit-spinat](- "?=#result.source")
+| [recipe_OnePotPastamitKürbis](- "?=#result.recipeRefOne")   | [One Pot Pasta mit Kürbis](- "?=#result.titleOne")  | [Sag Hallo zu deinem heutigen Mittagessen: One Pot Pasta mit Kürbis! Feine Penne mit Speck, Kürbis, Salbei und Olivenöl. Mehr Worte sind nicht nötig...](- "?=#result.descriptionOne") | [Pasta](- "?=#result.tagOneFirst") [Tag2](- "?=#result.tagOneSecond") |[12](- "?=#result.countOne") | [https://www.daskochrezept.de/rezepte/one-pot-pasta-mit-kuerbis](- "?=#result.sourceOne")
+| [recipe_OnePotPastamitSpinat](- "?=#result.recipeRefTwo")   | [One Pot Pasta mit Spinat](- "?=#result.titleTwo")  | [One Pot Pasta + Spinat = ein Essen für Feinschmecker: Wenn du für Spinat, Knoblauch und Nudeln brennst, wirst du dieses Gericht jeden Tag essen wollen!](- "?=#result.descriptionTwo") | [Pasta](- "?=#result.tagTwoFirst") |[7](- "?=#result.countTwo") | [https://www.daskochrezept.de/rezepte/one-pot-pasta-mit-spinat](- "?=#result.sourceTwo")
 ### /recipes/{recipeRef}
 
 #### GET
