@@ -30,7 +30,7 @@ response is including Title and short description. To get ingredients and Instru
 
 #### [Example](- "getRecipes")
 
-[/api/recipes](- "#api") is calling a [function](- "#result = getRecipes(#api)") to get all Recipes from Database. The api should contain the following recipes:
+[/api/recipes/all](- "#api") is calling a [function](- "#result = getRecipes(#api)") to get all Recipes from Database. The api should contain the following recipes:
 
 
 | RecipeRef | Name | Short Description | Tags | Ingredient Count | link |
@@ -73,12 +73,12 @@ Returns all Ingredients
 
 #### [Example](- "getIngredients")
 
-[/api/ingredients](- "#api") is calling a [Endpoint](- "#resultIng = getIngredients(#api)") to get all Inredients from Database. The response should contain the following information:
+[/api/ingredients/all](- "#api") is calling a [Endpoint](- "#resultIng = getIngredients(#api)") to get all Ingredients from Database. The response should contain the following information:
 
-| Name | unit | RecipeReferences (List of all recipe references with this ingredient)| RecipeRef: Amount (each recipe Reference should contain the Amount of this ingredient) | RecipeRef: Source |
-| ---| -------| -----------------------------------------------------------| ---------------------------------------------------------------------------------------| ----------------- |
-|[Tomate](- "?=#resultIng.nameOne")|[kg for now](- "?=#resultIng.ingredientOne")|["recipe_OnePotPastamitGarnelen","recipe_OnePotPastamitpassiertenTomaten","recipe_VeganeOnePotPasta","recipe_OnePotPastamitTomateundBasilikum","recipe_OnePotPastamitGemüse","recipe_OnePotPastaGrundrezept"](- "?=#resultIng.recipeRefListOne")| The amount of **Lauchstange** within the first reciperef should be [5](- "?=#resultIng.recipeAmountOneFirst")| the link to the first recipe should be: [https://www.daskochrezept.de/rezepte/one-pot-pasta-mit-garnelen](- "?=#resultIng.recipeSourceOnefirst")|
-|[Lauchstange](- "?=#resultIng.nameTwo")|[kg for now](- "?=#resultIng.ingredientTwo")| [recipe_OnePotPastamitSpargel](- "?=#resultIng.recipeRefListTwo")| The amount of **Tomate** within the first reciperef should be [1](- "?=#resultIng.recipeAmountTwoFirst")| the link to the first recipe should be: [https://www.daskochrezept.de/rezepte/one-pot-pasta-mit-spargel](- "?=#resultIng.recipeSourceTwofirst")|
+| Name | unit | RecipeReferences (List of all recipe references with this ingredient) |
+| ---| -------| -----------------------------------------------------------|
+|[Tomate](- "?=#resultIng.nameOne")|[kg for now](- "?=#resultIng.unitOne")|[ recipe_OnePotPastamitBasilikum](- "?=#resultIng.recipeRefListOneFirst") , [recipe_OnePotPastamitTomateundBasilikum](- "?=#resultIng.recipeRefListOneSecond"), [recipe_OnePotPastaohneFleisch](- "?=#resultIng.recipeRefListOneThird"), [recipe_OnePotPastaBolognese](- "?=#resultIng.recipeRefListOneFourth")|
+|[Paprikaschote](- "?=#resultIng.nameTwo")|[kg for now](- "?=#resultIng.unitTwo")| [ recipe_OnePotPastamitPaprika](- "?=#resultIng.recipeRefListTwoFirst")| 
 ##### Parameters
 
 | Name | Located in | Description | Required | Schema |
