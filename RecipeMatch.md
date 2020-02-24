@@ -2,8 +2,8 @@
 
 user can POST a stack to Backend with a List of ingredients. 
 Endpoint for Request: api/match
-###Parameter
-###Requrst Body
+### Parameter
+### Request Body
 
 
 ### Example
