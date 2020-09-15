@@ -15,7 +15,7 @@ To get all information for *Tomate*,  the button is calling [/api/ingredients/](
 The called [Function](- "#resultIngName = getIngredientByNameOne(#api,#ingOne)") should return these information:
 * Name: [Tomate](- "?=#resultIngName.name")
 * Unit: [kg for now](- "?=#resultIngName.unit")
-* Recipe References: [recipe_OnePotPastamitBasilikum](- "?=#resultIngName.firstRef"), [recipe_OnePotPastamitTomateundBasilikum](- "?=#resultIngName.secondRef"), [recipe_OnePotPastaohneFleisch](- "?=#resultIngName.thirdRef"), [recipe_OnePotPastaBolognese](- "?=#resultIngName.fourthRef")
+* Recipe References: [recipe_OnePotPastamitBasilikum](- "?=#resultIngName.firstRef"), [recipe_OnePotPastaohneFleisch](- "?=#resultIngName.secondRef"), [recipe_OnePotPastamitTomateundBasilikum](- "?=#resultIngName.thirdRef"), [recipe_OnePotPastaBolognese](- "?=#resultIngName.fourthRef")
 
 To get all information for *Gorgonzola* the button is calling [/api/ingredients/](- "#api")[Gorgonzola](- "#ingTwo")
 The called [Function](- "#resultIngName = getIngredientByNameTwo(#api,#ingTwo)") should return these information:
